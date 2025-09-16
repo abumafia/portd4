@@ -1339,7 +1339,7 @@
         async function loadContent() {
             try {
                 // Load images
-                const imagesResponse = await fetch('/api/images');
+                const imagesResponse = await fetch('https://portfolioxzd.onrender.com/api/images');
                 const images = await imagesResponse.json();
                 
                 const galleryContainer = document.getElementById('gallery-container');
@@ -1361,7 +1361,7 @@
                 });
                 
                 // Load services
-                const servicesResponse = await fetch('/api/services');
+                const servicesResponse = await fetch('https://portfolioxzd.onrender.com/api/services');
                 const services = await servicesResponse.json();
                 
                 const servicesContainer = document.getElementById('services-container');
@@ -1379,7 +1379,7 @@
                 });
                 
                 // Load posts
-                const postsResponse = await fetch('/api/posts');
+                const postsResponse = await fetch('https://portfolioxzd.onrender.com/api/posts');
                 const posts = await postsResponse.json();
                 
                 const postsContainer = document.getElementById('posts-container');
